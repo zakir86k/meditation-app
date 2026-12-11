@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "meditation-app",
+    "name": "Meditation",
     "slug": "meditation-app",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -19,7 +19,14 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
-    }
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-localization"
+    ],
+    "scheme": "meditation"
   }
 }
