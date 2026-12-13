@@ -13,11 +13,11 @@ target_min: 3
 est_min_kk: 3.3
 est_min_ru: 3.0
 difficulty: beginner
-status: Pending review
-status_kk: Pending review
-status_ru: Pending review
+status: Approved
+status_kk: Approved
+status_ru: Approved
 version: 0.1
-updated: 2026-12-11
+updated: 2026-12-12
 author: Claude (draft)
 ---
 
@@ -101,3 +101,4 @@ A 3-minute practice for the moment right after something upsetting: a bad mark, 
 | Date | Who | Language | Decision | Notes |
 | --- | --- | --- | --- | --- |
 | 2026-12-11 | Claude | both | Draft → Pending review | v0.1 |
+| 2026-12-12 | Zakir | both | Pending review → Approved | Approved as written; Сіз/вы confirmed |
