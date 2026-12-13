@@ -1,11 +1,13 @@
 ---
 doc: Review packet, week of 14 Dec 2026 (batch 1)
-status: Pending review
+status: Approved (12 Dec 2026)
 prepared: 2026-12-11
 reviewer: Zakir (Kazakh + Russian language, content sign-off)
 ---
 
 # Review packet: batch 1 (6 pilot scripts)
+
+**Outcome, 12 Dec 2026:** Zakir approved all 6 scripts in both languages as written, and confirmed Сіз/вы (G1). Per-script open questions are closed with the current wording.
 
 Six pilot scripts are ready for your language and content review. Nothing here blocks other work: new scripts keep being drafted while this batch waits. Only Approved scripts go to audio and to students.
 
@@ -20,12 +22,12 @@ Six pilot scripts are ready for your language and content review. Nothing here b
 
 | ID | Session | Target | Est. KK | Est. RU | KK verdict | RU verdict | Content verdict | Open questions |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| STR-01 | Exam Anxiety (revised prototype) | 5 min | 5.1 | 4.9 | | | | 3 |
-| STR-02 | Emotional Reset | 3 min | 3.3 | 3.0 | | | | 2 |
-| FOC-01 | Before Studying | 5 min | 4.8 | 4.7 | | | | 2 |
-| FOC-02 | Mindful Break | 3 min | 2.9 | 2.8 | | | | 1 |
-| SLF-01 | Being Kind to Yourself | 8 min | 7.6 | 7.6 | | | | 3 |
-| SLP-01 | Sleep Wind-Down | 20 min | 20.3 | 19.8 | | | | 3 |
+| STR-01 | Exam Anxiety (revised prototype) | 5 min | 5.1 | 4.9 | Approved | Approved | Approved | 3 |
+| STR-02 | Emotional Reset | 3 min | 3.3 | 3.0 | Approved | Approved | Approved | 2 |
+| FOC-01 | Before Studying | 5 min | 4.8 | 4.7 | Approved | Approved | Approved | 2 |
+| FOC-02 | Mindful Break | 3 min | 2.9 | 2.8 | Approved | Approved | Approved | 1 |
+| SLF-01 | Being Kind to Yourself | 8 min | 7.6 | 7.6 | Approved | Approved | Approved | 3 |
+| SLP-01 | Sleep Wind-Down | 20 min | 20.3 | 19.8 | Approved | Approved | Approved | 3 |
 
 Estimates use assumed speaking rates (Russian 100, Kazakh 85 words per minute; 85% of that for sleep) plus marked pauses. They will be replaced with real lengths after the voice test.
 
