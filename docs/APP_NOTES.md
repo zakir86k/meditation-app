@@ -11,7 +11,7 @@
 ## Pilot web player
 - Build: `npm run build:pilot` writes a static site to `dist-pilot/` (one page per session, no server, no accounts).
 - Try it locally: `npm run serve:pilot`, then open the address it prints.
-- Host it anywhere that serves static files (EAS Hosting, Netlify, GitHub Pages, Cloudflare Pages). Sharing the link with students counts as publishing, so it is Zakir's call.
+- Hosting (Zakir chose GitHub Pages, 14 Dec 2026): `.github/workflows/pilot-pages.yml` rebuilds and publishes on every push to main, at https://zakir86k.github.io/meditation-app/. One-time setup: repo Settings > Pages > Source: GitHub Actions. Pages on a private repo needs a paid GitHub plan; otherwise the repo must be public. The build sets `EXPO_BASE_URL=/meditation-app` (read in `app.config.js`).
 - On web, pages are pre-rendered in Kazakh; the browser's language (or the student's last choice) is applied once the page has loaded.
 
 ## How content flows
