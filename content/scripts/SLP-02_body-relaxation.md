@@ -8,16 +8,16 @@ segment: Students with sleep difficulties
 user_need: I want to sleep better
 intended_outcome: Release tension muscle group by muscle group
 method: Progressive muscle relaxation
-format: extended
+format: sleep
 target_min: 15
 est_min_kk: 15.6
 est_min_ru: 15.4
 difficulty: beginner
-status: Pending review
-status_kk: Pending review
-status_ru: Pending review
+status: Approved
+status_kk: Approved
+status_ru: Approved
 version: 0.1
-updated: 2026-12-13
+updated: 2026-12-14
 author: Claude (draft)
 ---
 
@@ -25,7 +25,7 @@ author: Claude (draft)
 
 ## Notes for the reviewer
 Day 2 of "7 Days to Better Sleep", listened to in bed. Where SLP-01 only notices the body, this session uses gentle progressive muscle relaxation lying down: feet, legs, belly, hands, arms, shoulders, face. Each area is tightened lightly ("a little, about half your strength"), while the breath keeps flowing, then released for a long silence. After the face, the session stops asking for any effort and just rests with the whole body.
-Like SLP-01 it has no "open your eyes" closing. The voice slows down and fades into silence, and it never promises sleep ("if sleep comes, let it come"). I timed it at the slower sleep pace (85% of the normal rate) because of how it will be recorded, although its format is "extended", not "sleep".
+Like SLP-01 it has no "open your eyes" closing. The voice slows down and fades into silence, and it never promises sleep ("if sleep comes, let it come"). I timed it at the slower sleep pace (85% of the normal rate) because of how it will be recorded, and its format is "sleep" (relabelled from "extended" on 14 Dec 2026).
 Safety: skip any area that hurts or is injured; never tense to the point of pain; breath keeps flowing; tensing is "for a few moments", not counted. Belly tensing is very light and optional because some listeners find it uncomfortable.
 Kazakh and Russian share structure and pauses. Some instructions differ in wording to sound natural, for example "табаныңызды өзіңізге қарай тартыңыз" vs "потяните носки на себя".
 
@@ -181,3 +181,4 @@ Kazakh and Russian share structure and pauses. Some instructions differ in wordi
 | Date | Who | Language | Decision | Notes |
 | --- | --- | --- | --- | --- |
 | 2026-12-13 | Claude | both | Draft → Pending review | v0.1, batch 2 |
+| 2026-12-14 | Zakir | both | Pending review → Approved | Approved as written; format relabelled extended → sleep |

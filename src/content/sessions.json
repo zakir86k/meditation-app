@@ -505,10 +505,10 @@
       "ru": 9.9
     },
     "difficulty": "intermediate",
-    "status": "Pending review",
+    "status": "Approved",
     "statusByLang": {
-      "kk": "Pending review",
-      "ru": "Pending review"
+      "kk": "Approved",
+      "ru": "Approved"
     },
     "version": "0.1",
     "body": {
@@ -886,10 +886,10 @@
       "ru": 4.7
     },
     "difficulty": "beginner",
-    "status": "Pending review",
+    "status": "Approved",
     "statusByLang": {
-      "kk": "Pending review",
-      "ru": "Pending review"
+      "kk": "Approved",
+      "ru": "Approved"
     },
     "version": "0.1",
     "body": {
@@ -1648,10 +1648,10 @@
       "ru": 9.9
     },
     "difficulty": "beginner",
-    "status": "Pending review",
+    "status": "Approved",
     "statusByLang": {
-      "kk": "Pending review",
-      "ru": "Pending review"
+      "kk": "Approved",
+      "ru": "Approved"
     },
     "version": "0.1",
     "body": {
@@ -2587,17 +2587,17 @@
       "en": "Body Relaxation"
     },
     "category": "Sleep and relaxation",
-    "format": "extended",
+    "format": "sleep",
     "targetMin": 15,
     "estMin": {
       "kk": 15.6,
       "ru": 15.4
     },
     "difficulty": "beginner",
-    "status": "Pending review",
+    "status": "Approved",
     "statusByLang": {
-      "kk": "Pending review",
-      "ru": "Pending review"
+      "kk": "Approved",
+      "ru": "Approved"
     },
     "version": "0.1",
     "body": {
@@ -3777,10 +3777,10 @@
       "ru": 9.3
     },
     "difficulty": "beginner",
-    "status": "Pending review",
+    "status": "Approved",
     "statusByLang": {
-      "kk": "Pending review",
-      "ru": "Pending review"
+      "kk": "Approved",
+      "ru": "Approved"
     },
     "version": "0.1",
     "body": {
@@ -4342,10 +4342,10 @@
       "ru": 7.6
     },
     "difficulty": "beginner",
-    "status": "Pending review",
+    "status": "Approved",
     "statusByLang": {
-      "kk": "Pending review",
-      "ru": "Pending review"
+      "kk": "Approved",
+      "ru": "Approved"
     },
     "version": "0.1",
     "body": {

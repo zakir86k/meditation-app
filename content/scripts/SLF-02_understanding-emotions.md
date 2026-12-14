@@ -13,11 +13,11 @@ target_min: 10
 est_min_kk: 10.2
 est_min_ru: 9.9
 difficulty: beginner
-status: Pending review
-status_kk: Pending review
-status_ru: Pending review
+status: Approved
+status_kk: Approved
+status_ru: Approved
 version: 0.1
-updated: 2026-12-13
+updated: 2026-12-14
 author: Claude (draft)
 ---
 
@@ -160,3 +160,4 @@ The Kazakh third question is first person ("қалай атар едім?"); the
 | Date | Who | Language | Decision | Notes |
 | --- | --- | --- | --- | --- |
 | 2026-12-13 | Claude | both | Draft → Pending review | v0.1, batch 2 |
+| 2026-12-14 | Zakir | both | Pending review → Approved | Approved as written |

@@ -1,11 +1,13 @@
 ---
 doc: Review packet, week of 21 Dec 2026 (batch 2)
-status: Pending review
+status: Approved (14 Dec 2026)
 prepared: 2026-12-13
 reviewer: Zakir (Kazakh + Russian language, content sign-off)
 ---
 
 # Review packet: batch 2 (6 scripts)
+
+**Outcome, 14 Dec 2026:** Zakir approved all 6 scripts in both languages as written, and agreed to relabel SLP-02 as a sleep session (G3). Per-script open questions are closed with the current wording.
 
 Six new scripts are ready for your language and content review. They follow the batch 1 decisions: Сіз/вы, softened titles, the same signposting line. Nothing here blocks other work, and only Approved scripts go to audio and to students.
 
@@ -20,12 +22,12 @@ Six new scripts are ready for your language and content review. They follow the 
 
 | ID | Session | Programme | Method | Target | Est. KK | Est. RU | KK verdict | RU verdict | Content verdict | Open questions |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| STR-03 | Letting Go of the Day's Tension | 7 Days of Stress Management | Progressive muscle relaxation | 10 min | 9.6 | 9.3 | | | | 3 |
-| STR-05 | After a Hard Day | (standalone) | Body scan | 8 min | 7.8 | 7.6 | | | | 3 |
-| FOC-03 | Deep Focus | 7 Days to Better Focus | Focused attention (intermediate) | 10 min | 10.1 | 9.9 | | | | 3 |
-| SLP-02 | Body Relaxation | 7 Days to Better Sleep | Progressive muscle relaxation, lying down | 15 min | 15.6 | 15.4 | | | | 3 |
-| SLF-02 | Understanding Emotions | 7 Days of Self-Compassion | Mindfulness of emotion | 10 min | 10.2 | 9.9 | | | | 3 |
-| GRW-01 | Finding Motivation | 14 Days of Personal Growth | Guided visualization | 5 min | 5.0 | 4.7 | | | | 3 |
+| STR-03 | Letting Go of the Day's Tension | 7 Days of Stress Management | Progressive muscle relaxation | 10 min | 9.6 | 9.3 | Approved | Approved | Approved | 3 |
+| STR-05 | After a Hard Day | (standalone) | Body scan | 8 min | 7.8 | 7.6 | Approved | Approved | Approved | 3 |
+| FOC-03 | Deep Focus | 7 Days to Better Focus | Focused attention (intermediate) | 10 min | 10.1 | 9.9 | Approved | Approved | Approved | 3 |
+| SLP-02 | Body Relaxation | 7 Days to Better Sleep | Progressive muscle relaxation, lying down | 15 min | 15.6 | 15.4 | Approved | Approved | Approved | 3 |
+| SLF-02 | Understanding Emotions | 7 Days of Self-Compassion | Mindfulness of emotion | 10 min | 10.2 | 9.9 | Approved | Approved | Approved | 3 |
+| GRW-01 | Finding Motivation | 14 Days of Personal Growth | Guided visualization | 5 min | 5.0 | 4.7 | Approved | Approved | Approved | 3 |
 
 Estimates use the same assumed speaking rates as batch 1 (Russian 100, Kazakh 85 words per minute; 85% of that for sleep), plus marked pauses and 10 s of music. All are within 10% of target.
 
