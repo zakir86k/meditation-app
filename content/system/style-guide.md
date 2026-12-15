@@ -1,8 +1,8 @@
 ---
 doc: Style guide and editorial checklist
-version: 0.1
+version: 0.2
 status: Draft / Pending review
-updated: 2026-12-11
+updated: 2026-12-12
 source: Master Development Document, sections 4 and 5 and 11 (11 Dec 2026)
 ---
 
@@ -15,7 +15,7 @@ Every script follows this guide. Run the checklist at the bottom before a script
 - Warm, calm, plain spoken language. Write for the ear, not the page: short sentences, one instruction per sentence.
 - One primary intended outcome per session. If a second goal creeps in, cut it or make it a separate session.
 - Invite, never command. Kazakh: "...көріңіз", "қаласаңыз...", "...болады". Russian: "попробуйте", "если хотите", "можно".
-- Address: polite plural **Сіз / вы** in both languages (assumption, see open question Q1).
+- Address: polite plural **Сіз / вы** in both languages (decided by Zakir, 12 Dec 2026).
 - No gendered Russian forms. Rephrase instead of writing "сделал(а)": use present tense, impersonal or "вы" forms.
 - No clinical or technical vocabulary unless needed ("тревожное расстройство", "паника", "диагноз" are out).
 - Kazakh is written as natural spoken Kazakh, not translated from Russian. The two versions share the outcome, the structure and the timing. Wording may differ.

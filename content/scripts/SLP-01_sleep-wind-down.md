@@ -13,11 +13,11 @@ target_min: 20
 est_min_kk: 20.3
 est_min_ru: 19.8
 difficulty: beginner
-status: Pending review
-status_kk: Pending review
-status_ru: Pending review
+status: Approved
+status_kk: Approved
+status_ru: Approved
 version: 0.1
-updated: 2026-12-11
+updated: 2026-12-12
 author: Claude (draft)
 ---
 
@@ -166,3 +166,4 @@ Listened to in bed with the lights off. The voice gets slower and quieter toward
 | Date | Who | Language | Decision | Notes |
 | --- | --- | --- | --- | --- |
 | 2026-12-11 | Claude | both | Draft → Pending review | v0.1 |
+| 2026-12-12 | Zakir | both | Pending review → Approved | Approved as written; Сіз/вы confirmed |

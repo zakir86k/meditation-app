@@ -15,10 +15,10 @@
       "ru": 4.7
     },
     "difficulty": "beginner",
-    "status": "Pending review",
+    "status": "Approved",
     "statusByLang": {
-      "kk": "Pending review",
-      "ru": "Pending review"
+      "kk": "Approved",
+      "ru": "Approved"
     },
     "version": "0.1",
     "body": {
@@ -300,10 +300,10 @@
       "ru": 2.8
     },
     "difficulty": "beginner",
-    "status": "Pending review",
+    "status": "Approved",
     "statusByLang": {
-      "kk": "Pending review",
-      "ru": "Pending review"
+      "kk": "Approved",
+      "ru": "Approved"
     },
     "version": "0.1",
     "body": {
@@ -505,10 +505,10 @@
       "ru": 7.6
     },
     "difficulty": "beginner",
-    "status": "Pending review",
+    "status": "Approved",
     "statusByLang": {
-      "kk": "Pending review",
-      "ru": "Pending review"
+      "kk": "Approved",
+      "ru": "Approved"
     },
     "version": "0.1",
     "body": {
@@ -934,10 +934,10 @@
       "ru": 19.8
     },
     "difficulty": "beginner",
-    "status": "Pending review",
+    "status": "Approved",
     "statusByLang": {
-      "kk": "Pending review",
-      "ru": "Pending review"
+      "kk": "Approved",
+      "ru": "Approved"
     },
     "version": "0.1",
     "body": {
@@ -1427,10 +1427,10 @@
       "ru": 4.9
     },
     "difficulty": "beginner",
-    "status": "Pending review",
+    "status": "Approved",
     "statusByLang": {
-      "kk": "Pending review",
-      "ru": "Pending review"
+      "kk": "Approved",
+      "ru": "Approved"
     },
     "version": "0.2",
     "body": {
@@ -1832,10 +1832,10 @@
       "ru": 3
     },
     "difficulty": "beginner",
-    "status": "Pending review",
+    "status": "Approved",
     "statusByLang": {
-      "kk": "Pending review",
-      "ru": "Pending review"
+      "kk": "Approved",
+      "ru": "Approved"
     },
     "version": "0.1",
     "body": {

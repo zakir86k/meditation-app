@@ -13,11 +13,11 @@ target_min: 5
 est_min_kk: 5.1
 est_min_ru: 4.9
 difficulty: beginner
-status: Pending review
-status_kk: Pending review
-status_ru: Pending review
+status: Approved
+status_kk: Approved
+status_ru: Approved
 version: 0.2
-updated: 2026-12-11
+updated: 2026-12-12
 author: Claude (revision of the master document prototype)
 ---
 
@@ -151,3 +151,4 @@ Revision of the prototype in master document section 6. What changed:
 | Date | Who | Language | Decision | Notes |
 | --- | --- | --- | --- | --- |
 | 2026-12-11 | Claude | both | Draft → Pending review | v0.2 revision of master prototype |
+| 2026-12-12 | Zakir | both | Pending review → Approved | Approved as written; Сіз/вы confirmed |

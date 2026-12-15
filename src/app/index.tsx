@@ -2,13 +2,14 @@ import { FlatList, Pressable, StyleSheet, Text, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { Link } from "expo-router";
 import { useTranslation } from "react-i18next";
-import { listSessions, isPublished } from "../content";
+import { listSessions, isReviewed } from "../content";
 import { LanguageSwitch } from "../components/LanguageSwitch";
-import type { Lang } from "../i18n";
+import { useRestoreLanguage, type Lang } from "../i18n";
 import { colors } from "../theme";
 
 export default function Home() {
   const { t, i18n } = useTranslation();
+  useRestoreLanguage();
   const lang = i18n.language as Lang;
   const sessions = listSessions(lang);
 
@@ -32,7 +33,7 @@ export default function Home() {
             <Pressable style={styles.card}>
               <Text style={styles.cardTitle}>{item.title[lang]}</Text>
               <Text style={styles.cardMeta}>{t("home.minutes", { count: item.targetMin })}</Text>
-              {!isPublished(item, lang) && <Text style={styles.badge}>{t("status.preview")}</Text>}
+              {!isReviewed(item, lang) && <Text style={styles.badge}>{t("status.preview")}</Text>}
             </Pressable>
           </Link>
         )}
