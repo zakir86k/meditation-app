@@ -38,7 +38,8 @@
     "typecheck": "tsc --noEmit",
     "build:web": "npm run content && expo export --platform web",
     "build:pilot": "npm run content && EXPO_PUBLIC_CONTENT_GATE=approved expo export --platform web --output-dir dist-pilot",
-    "serve:pilot": "npx serve dist-pilot"
+    "serve:pilot": "npx serve dist-pilot",
+    "voice-bakeoff": "tsx scripts/voice-bakeoff.ts"
   },
   "private": true
 }
