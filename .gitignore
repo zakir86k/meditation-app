@@ -40,3 +40,11 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# secrets for the voice bake-off (copy .env.example to .env); never commit
+.env
+.env.*
+!.env.example
+
+# voice bake-off clips (audio never goes in git; upload to Drive 04_Audio)
+voice-bakeoff-output/
